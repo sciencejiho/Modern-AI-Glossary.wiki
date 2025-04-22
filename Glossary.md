@@ -1,4 +1,4 @@
-## Training & Optimization Techniques <a id="training-optimization-techniques"></a>
+# Training & Optimization Techniques <a id="training-optimization-techniques"></a>
 
 *(A collection of key methods and “tricks” that improve neural network training. These include optimization algorithms, regularization methods to prevent overfitting, normalization schemes to stabilize learning, and other practical techniques developed over years of research.)*
 
@@ -38,7 +38,7 @@
 *(These techniques and many others – such as **mixup data augmentation**, **synchronous vs. asynchronous training** (for multi-GPU), **activation functions** beyond ReLU (LeakyReLU, GELU in Transformers, etc.), and **regularizers like DropConnect or spectral norm** – form the toolkit that practitioners use to train neural networks effectively. Mastery of these often separates good results from great results in deep learning.)*
 
 
-## Evaluation Metrics and Practices <a id="evaluation-metrics-and-practices"></a>
+# Evaluation Metrics and Practices <a id="evaluation-metrics-and-practices"></a>
 
 *(Key metrics used to evaluate AI models, varying by task. Understanding these metrics is essential for interpreting model performance.)*
 
@@ -72,7 +72,7 @@
 
 *(The choice of metric depends on the task objectives. Often multiple metrics are reported to give a fuller picture (e.g. both accuracy and F1 for imbalanced classification, or BLEU and human evaluation for translation). It’s important to understand what each metric captures and its failure modes – e.g. optimizing one metric might hurt another or not align with true user satisfaction. Proper evaluation is as critical as good training in assessing AI systems.)*
 
-## Deployment and Model Compression Methods <a id="deployment-and-model-compression-methods"></a>
+# Deployment and Model Compression Methods <a id="deployment-and-model-compression-methods"></a>
 
 *(Methods that enable taking trained models into production, often under computational or memory constraints. These include model compression techniques and frameworks to run models efficiently on various hardware.)*
 
@@ -96,7 +96,7 @@
 
 *(In summary, deployment of AI models requires **compressing and optimizing models for the target hardware**, whether that means reducing size for mobile or optimizing throughput for servers. Techniques like quantization, pruning, and distillation allow us to retain the accuracy of massive research models in much smaller, faster forms. Tools and engines then take those models and squeeze out every bit of performance. A successful deployment bridges the gap between a high-accuracy model in the lab and a reliable, efficient system in the real world.)*
 
-## Additional Terms and Concepts <a id="additional-terms-and-concepts"></a>
+# Additional Terms and Concepts <a id="additional-terms-and-concepts"></a>
 
 *(A glossary of other general terms commonly used in modern AI/deep learning discourse, with brief explanations.)*
 
