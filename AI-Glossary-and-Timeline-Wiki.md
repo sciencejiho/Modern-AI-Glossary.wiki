@@ -1,10 +1,8 @@
-# AI Glossary and Timeline Wiki
-
 Welcome to the AI Glossary and Timeline! This wiki provides a structured, curated reference of foundational models, evolutionary trends, and core concepts in modern artificial intelligence.
 
 Use the links below to explore the main areas:
 
-## 📚 Main Sections
+# 📚 Table of Contents
 - [🕰️ Timeline](Timeline.md)
   - [Foundational Architectures (1950s–2010s)](https://github.com/sciencejiho/Modern-AI-Glossary/wiki/Timeline#foundational-architectures-1950s2010s)
   - [Computer Vision Models (2012–2020)](https://github.com/sciencejiho/Modern-AI-Glossary/wiki/Timeline#computer-vision-models-2012–2020)
