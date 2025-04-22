@@ -1,0 +1,1 @@
+Welcome to the AI Glossary and Timeline! This wiki provides a structured, curated reference of foundational models, evolutionary trends, and core concepts in modern artificial intelligence.
